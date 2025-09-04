@@ -1,9 +1,9 @@
 module github.com/heyvito/eswim
 
-go 1.21.1
+go 1.22.0
 
 require (
-	github.com/cloudflare/circl v1.3.6
+	github.com/cloudflare/circl v1.6.1
 	github.com/heyvito/defip v0.1.2
 	github.com/influxdata/tdigest v0.0.1
 	github.com/stretchr/testify v1.8.4
